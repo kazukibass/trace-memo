@@ -2,7 +2,11 @@ import { useId, useState } from "react";
 import type { MemoTable } from "./memoTable";
 import KanpeExport from "./KanpeExport";
 import MockExamExport from "./MockExamExport";
+import PoseBoardExport from "./PoseBoardExport";
+import FlowDraftExport from "./FlowDraftExport";
 import { createMockExamTable } from "./mockExamAdapter";
+import { createPoseBoardTable } from "./poseBoardAdapter";
+import { createFlowDraftTable } from "./flowDraftAdapter";
 import {
   appendMemoTableColumn, appendMemoTableRow, createMemoTable, deleteMemoTableColumn,
   deleteMemoTableRow, isMemoTableContent, memoTableJson, parseMemoTable,
@@ -35,6 +39,8 @@ export function MemoTableEditor({ content, onChange, title }: Props) {
       </button>
       {!content.length && <button type="button" className="structured-memo-secondary" onClick={() => change({ columns: ["時間", "本文"], rows: [["0:00", ""], ["1:00", ""]] })}>Kanpe台本テンプレート</button>}
       {!content.length && <button type="button" className="structured-memo-secondary" onClick={() => change(createMockExamTable())}>Mock Exam問題集テンプレート</button>}
+      {!content.length && <button type="button" className="structured-memo-secondary" onClick={() => change(createPoseBoardTable())}>Pose Board絵コンテテンプレート</button>}
+      {!content.length && <button type="button" className="structured-memo-secondary" onClick={() => change(createFlowDraftTable())}>FlowDraftフロー図テンプレート</button>}
     </div>;
   }
 
@@ -128,6 +134,8 @@ export function MemoTableEditor({ content, onChange, title }: Props) {
     </details>
     <KanpeExport title={title} table={table} />
     <MockExamExport title={title} table={table} />
+    <PoseBoardExport title={title} table={table} />
+    <FlowDraftExport title={title} table={table} />
   </div>;
 }
 
