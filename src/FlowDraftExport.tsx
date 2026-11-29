@@ -60,7 +60,7 @@ export default function FlowDraftExport({ title, table }: { title: string; table
       })}
     </div>
     <p>ノードIDは英字から始めます。例：A、B、step-1。接続先が複数あるときは相手のIDを1行ずつ入力します。未指定なら接続しません。行の順番から接続を推測することはありません。</p>
-    <p>種類は空欄ならprocess。指定可能：{FLOW_DRAFT_NODE_TYPES.join("、")}。補足はノードの説明欄になります。配置は行順の下書きで、接続の意味は未指定です。</p>
+    <p>種類は空欄ならprocess。指定可能：{FLOW_DRAFT_NODE_TYPES.join("、")}。補足はノードの説明欄になります。配置は行順の下書きで、接続の意味は未指定です。列の選択は書き出し時の設定です。</p>
     <p>FlowDraftでは現在の図面が置き換わるため、先に編集中の図を保存してからJSONファイルを読み込んでください。</p>
     {result.ok ? <>
       <p role="status">{Object.keys(result.data.nodes).length}ノード / {Object.keys(result.data.conns).length}接続を出力できます。</p>

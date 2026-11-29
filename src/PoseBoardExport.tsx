@@ -62,7 +62,7 @@ export default function PoseBoardExport({ title, table }: { title: string; table
         </select>
       </label>)}
     </div>
-    <p>回転は-180〜180度の整数を入力します。空欄は0度。現行Pose Boardの表示はコマ番号で、コマ名はJSONの中に保持されます。台詞・説明・メモタイトルなどは読み込み先に保持されないため、元メモに残ります。</p>
+    <p>回転は-180〜180度の整数を入力します。空欄は0度。体格と列の選択は書き出し時の設定で、メモを開き直したら選び直してください。現行Pose Boardの表示はコマ番号で、コマ名はJSONの中に保持されます。台詞・説明・メモタイトルなどは読み込み先に保持されないため、元メモに残ります。</p>
     {result.ok ? <>
       <p role="status">{result.data.frames.length}コマを出力できます。</p>
       <div className="pose-board-export-actions">
