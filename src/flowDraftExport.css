@@ -1,0 +1,10 @@
+/* Match the existing table exporters; do not focus fields or trigger mobile zoom. */
+.flow-draft-export { min-width: 0; border: 1px solid #d2d7ce; border-radius: 9px; padding: 10px; }
+.flow-draft-export summary { font-size: 14px; min-height: 44px; line-height: 1.6; display: list-item; padding: 10px 0; cursor: pointer; color: #31553d; font-weight: 700; }
+.flow-draft-export p, .flow-draft-export li { font-size: 14px; color: #59665d; line-height: 1.6; overflow-wrap: anywhere; }
+.flow-draft-export-columns { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+.flow-draft-export select, .flow-draft-export textarea { font-size: 16px; min-width: 0; min-height: 44px; }
+.flow-draft-export-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.flow-draft-export-actions button { min-height: 44px; padding: 7px 12px; border: 1px solid #9db5a1; border-radius: 8px; background: #fff; color: #31553d; font-weight: 600; }
+.flow-draft-export .flow-draft-export-errors { padding-left: 20px; }
+@media(max-width: 650px) { .flow-draft-export-columns { grid-template-columns: 1fr; } }
